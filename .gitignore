@@ -1,0 +1,59 @@
+
+data/
+!data/README.md            # Pero sí incluir documentación del origen
+!data/sample_data.csv      # Y datos de ejemplo si los tienes
+
+outputs/
+results/
+reports/*.pdf              # No subir PDFs pesados de informes
+reports/*.pptx             # Ni presentaciones grandes
+*.log                      # Archivos de log
+*.tmp                      # Archivos temporales
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+*.so
+
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.model
+*.sav
+
+
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+*.out
+
+
+*.zip
+*.tar
+*.gz
+*.7z
+
+
+.env
+*.env
+*.venv
+venv/
+env/
+.DS_Store                # Archivo oculto de macOS
+Thumbs.db                # Archivo oculto de Windows
+
+
+.vscode/
+.idea/
+*.code-workspace
+
+
+*.csv
+*.xlsx
+*.xls
+*.json
+*.xml
+*.parquet
